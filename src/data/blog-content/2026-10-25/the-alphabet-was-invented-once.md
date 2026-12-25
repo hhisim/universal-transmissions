@@ -14,6 +14,10 @@ Almost every alphabet on Earth right now — the one this sentence is written in
 
 This essay tells that real story first, because it's genuinely remarkable on its own and deserves to be known as history before it gets touched by anything else. Then it does something the corpus of esoteric material this piece draws from insists on doing anyway: it shows you what later mystics, working from a much older intuition that letters were never just arbitrary marks, tried to do with that same historical mystery — and it's honest, the whole way through, about which parts of that second half are solid ground and which parts are somebody's genuinely fascinating, entirely unproven guess.
 
+Companion film — the short version of this essay:
+
+https://www.youtube.com/watch?v=bF7n7RqX95Q
+
 ## Where Did the Alphabet Actually Come From?
 
 In the early 1900s, the British Egyptologist W.M. Flinders Petrie was excavating at Serabit el-Khadim, a remote turquoise-mining site in the Sinai Peninsula that Egyptian expeditions had worked, on and off, since at least 2800 BCE, with especially intense activity during the Middle Kingdom's 12th Dynasty. Around 1904 and 1905, he found something odd carved into the rock: short inscriptions, using a small number of simplified, pictorial signs, that clearly weren't standard Egyptian hieroglyphics, but that also clearly borrowed from them. One especially important piece, a small red sandstone sphinx now in the British Museum, was inscribed twice — once in ordinary hieroglyphs, and once in this stranger, simpler script.
