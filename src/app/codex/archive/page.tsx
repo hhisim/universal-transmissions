@@ -114,7 +114,7 @@ export default function ArchivePage({
             <ul className="cx-sys">
               {SYSTEMS.map((s) => (
                 <li key={s.sys}>
-                  <Link className="cx-syslink" href={systemHref(s.sys)}>
+                  <Link prefetch={false} rel="nofollow" className="cx-syslink" href={systemHref(s.sys)}>
                     <span className="cx-sysname">{prettySystem(s.sys)}</span>
                     <span className="cx-syscount">{s.count}</span>
                   </Link>
@@ -145,7 +145,7 @@ export default function ArchivePage({
           <ul className="cx-grid">
             {records.map((r) => (
               <li key={r.id}>
-                <Link className="cx-card" href={archiveHref(r.id, systemHref(sys))}>
+                <Link prefetch={false} rel="nofollow" className="cx-card" href={archiveHref(r.id, systemHref(sys))}>
                   <span className="cx-card-name">{r.e}</span>
                 </Link>
               </li>
@@ -187,7 +187,7 @@ export default function ArchivePage({
             <ul className="cx-grid">
               {result.names.map((n) => (
                 <li key={n.id}>
-                  <Link className="cx-card" href={archiveHref(n.id, from)}>
+                  <Link prefetch={false} rel="nofollow" className="cx-card" href={archiveHref(n.id, from)}>
                     <span className="cx-chip">{prettySystem(n.sys)}</span>
                     <span className="cx-card-name">{n.e}</span>
                   </Link>
@@ -218,7 +218,7 @@ export default function ArchivePage({
                   <ul className="cx-sharedlist">
                     {v.records.map((r) => (
                       <li key={r.id}>
-                        <Link className="cx-rellink" href={archiveHref(r.id, from)}>
+                        <Link prefetch={false} rel="nofollow" className="cx-rellink" href={archiveHref(r.id, from)}>
                           {r.e} <span className="cx-relsys">{prettySystem(r.sys)}</span>
                         </Link>
                       </li>
@@ -265,7 +265,7 @@ export default function ArchivePage({
           <ul className="cx-grid">
             {seeds.map((s) => (
               <li key={s.id}>
-                <Link className="cx-card" href={archiveHref(s.id, "/codex/archive")}>
+                <Link prefetch={false} rel="nofollow" className="cx-card" href={archiveHref(s.id, "/codex/archive")}>
                   <span className="cx-chip">{prettySystem(s.sys)}</span>
                   <span className="cx-card-name">{s.e}</span>
                   <span className="cx-card-meta">reaches {s.reaches} systems</span>
@@ -284,7 +284,7 @@ export default function ArchivePage({
           <ul className="cx-sys">
             {SYSTEMS.map((s) => (
               <li key={s.sys}>
-                <Link className="cx-syslink" href={systemHref(s.sys)}>
+                <Link prefetch={false} rel="nofollow" className="cx-syslink" href={systemHref(s.sys)}>
                   <span className="cx-sysname">{prettySystem(s.sys)}</span>
                   <span className="cx-syscount">{s.count}</span>
                 </Link>
@@ -359,7 +359,7 @@ export default function ArchivePage({
           {arrival.source ? (
             <>
               You arrived from{" "}
-              <Link className="cx-rellink" href={sourceHref ?? contextHref} data-arrival-source="true">
+              <Link prefetch={false} rel="nofollow" className="cx-rellink" href={sourceHref ?? contextHref} data-arrival-source="true">
                 {arrival.source.e}
               </Link>{" "}
               <span className="cx-relsys">{prettySystem(arrival.source.sys)}</span>
@@ -378,7 +378,7 @@ export default function ArchivePage({
       {/* Selection stays at the top, with the Oracle action beside it. */}
       <header className="cx-head">
         <p className="cx-kicker">
-          <Link className="cx-sysinline" href={systemHref(entry.sys)}>{sysName}</Link>
+          <Link prefetch={false} rel="nofollow" className="cx-sysinline" href={systemHref(entry.sys)}>{sysName}</Link>
           {" — Codex record"}
         </p>
         <h1 className="cx-title">{entry.e}</h1>
@@ -389,7 +389,7 @@ export default function ArchivePage({
           )}. {entry.fields.length > 0 ? "Each is carried with the record it belongs to." : ""}
         </p>
         <p className="cx-askrow">
-          <Link className="cx-ask" href={oracleHref}>
+          <Link prefetch={false} rel="nofollow" className="cx-ask" href={oracleHref}>
             Ask the Oracle about {entry.e} →
           </Link>
         </p>
@@ -444,7 +444,7 @@ export default function ArchivePage({
                   <ul className="cx-sharedlist">
                     {g.examples.map((r, i) => (
                       <li key={`${r.target.id}-${i}`}>
-                        <Link className="cx-rellink" href={archiveHref(r.target.id, selfHref)}>
+                        <Link prefetch={false} rel="nofollow" className="cx-rellink" href={archiveHref(r.target.id, selfHref)}>
                           {r.target.e}
                         </Link>
                         <span className="cx-relvia">
@@ -515,7 +515,7 @@ export default function ArchivePage({
                   <ul className="cx-sharedlist">
                     {s.others.map((o) => (
                       <li key={o.id}>
-                        <Link className="cx-rellink" href={archiveHref(o.id, selfHref)}>
+                        <Link prefetch={false} rel="nofollow" className="cx-rellink" href={archiveHref(o.id, selfHref)}>
                           {o.e} <span className="cx-relsys">{prettySystem(o.sys)}</span>
                         </Link>
                       </li>
@@ -633,7 +633,7 @@ export default function ArchivePage({
           The Oracle picks up this selection and answers about it, then brings you back to this
           record.
         </p>
-        <Link className="cx-ask" href={oracleHref}>
+        <Link prefetch={false} rel="nofollow" className="cx-ask" href={oracleHref}>
           Ask about {entry.e} (in {sysName}) →
         </Link>
       </section>

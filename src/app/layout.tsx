@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Analytics } from "@vercel/analytics/react";
 import "./globals.css";
 import PageBackground from "@/components/ui/PageBackground";
 import Navigation from "@/components/ui/Navigation";
@@ -115,7 +114,6 @@ window.__utGetSession = function() {
       </head>
       <body className="antialiased">
         <PageBackground />
-        <Analytics />
         <InteractionTracker />
         <AuthSessionGate />
         <Navigation />

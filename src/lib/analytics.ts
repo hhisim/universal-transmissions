@@ -1,6 +1,6 @@
 "use client";
 
-import { track as vercelTrack } from "@vercel/analytics/react";
+
 
 type Primitive = string | number | boolean | null | undefined;
 
@@ -60,27 +60,6 @@ function getSessionId(): string | undefined {
   }
 }
 
-function vercelProperties(payload: UtAnalyticsPayload): Record<string, Primitive> {
-  const props: Record<string, Primitive> = {
-    category: payload.category,
-    action: payload.action,
-    placement: payload.placement,
-    path: payload.path,
-    target_url: payload.target_url,
-    product_id: payload.product_id,
-    sku: payload.sku,
-    post_slug: payload.post_slug,
-    entity_id: sanitizedEntityId(payload.entity_id),
-    entity_type: sanitizedEntityId(payload.entity_type),
-  };
-
-  for (const [key, value] of Object.entries(payload.meta || {})) {
-    props[`meta_${key}`] = value;
-  }
-
-  return Object.fromEntries(Object.entries(props).filter(([, value]) => value !== undefined));
-}
-
 export function trackUtEvent(payload: UtAnalyticsPayload): void {
   if (typeof window === "undefined" || !payload.event_name) return;
 
@@ -99,11 +78,6 @@ export function trackUtEvent(payload: UtAnalyticsPayload): void {
     user_agent: navigator.userAgent,
   };
 
-  try {
-    vercelTrack(payload.event_name, vercelProperties(enriched));
-  } catch {
-    // Analytics must never interrupt the experience.
-  }
 
   try {
     const body = JSON.stringify(enriched);
