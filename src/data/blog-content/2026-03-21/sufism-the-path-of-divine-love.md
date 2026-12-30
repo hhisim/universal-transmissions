@@ -1,3 +1,7 @@
+Companion film — the short version of this essay:
+
+https://www.youtube.com/watch?v=Am6zFTF9VlI
+
 ## Layer 1: The Human Anchor
 
 ### The Heart of Islamic Mysticism
