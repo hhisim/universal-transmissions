@@ -22,6 +22,10 @@ Zhuangzi's answer is one of the strangest verbs in the classical archive: fast. 
 
 That reduction is a form of craft. It creates a little unoccupied space between contact and capture. In that space, another person can remain other. A material can resist the design imposed on it. A question can stay alive long enough to disclose what it is actually asking. A body can register its own yes, no, fatigue, and curiosity before the story built around those signals starts speaking for it.
 
+Companion film — the short version of this essay:
+
+https://www.youtube.com/watch?v=ECgb-Zgzb0o
+
 ## The problem is not that you think
 
 The contemporary fantasy of mental quiet usually takes one of two forms. Either quiet means suppressing thought — achieving a polished blankness that can be displayed as spiritual success — or it means optimizing thought until every interval is productive. One approach fights the mind; the other recruits it as a machine. Both make the same mistake: they treat attention as property owned by an inner manager.
